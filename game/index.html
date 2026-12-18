@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Ledger — a three-lane card duel</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <aside id="sidebar">
+    <div id="brand">
+      <div id="brand-mark" aria-hidden="true"></div>
+      <div>
+        <h1>EMBER<br>LEDGER</h1>
+        <p>three lanes &middot; one audit</p>
+      </div>
+    </div>
+    <section id="auditor-panel" class="panel"></section>
+    <section id="intent-panel" class="panel"></section>
+    <section id="player-panel" class="panel"></section>
+    <div id="controls">
+      <button id="end-turn" type="button">End Turn &#9654;</button>
+      <button id="mulligan" type="button">Mulligan</button>
+      <button id="restart" type="button">Restart (R)</button>
+      <button id="mute" type="button">Sound: On (M)</button>
+    </div>
+    <section id="log-panel" class="panel">
+      <h2>Ledger Log</h2>
+      <ol id="log"></ol>
+    </section>
+    <p id="keys">Keys: 1&ndash;7 pick card &middot; &#8592;&#8594; lane<br>Enter play &middot; Space end turn</p>
+  </aside>
+  <main id="table">
+    <div id="enemy-hand" aria-label="The Auditor's hand"></div>
+    <div id="lanes"></div>
+    <div id="hand" aria-label="Your hand"></div>
+    <div id="floaters" aria-hidden="true"></div>
+  </main>
+  <div id="overlay"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
